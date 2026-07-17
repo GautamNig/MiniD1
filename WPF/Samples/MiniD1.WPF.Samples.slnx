@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Controls/">
+    <Project Path="../Controls/MiniD1.WPF.Core/MiniD1.WPF.Core.csproj" />
+    <Project Path="../Controls/MiniD1.WPF.ExpressionEditor/MiniD1.WPF.ExpressionEditor.csproj" />
+    <Project Path="../Controls/MiniD1.WPF.Menu/MiniD1.WPF.Menu.csproj" />
+  </Folder>
+  <Folder Name="/Samples/">
+    <Project Path="MiniD1.WPF.MenuExplorer/MiniD1.WPF.MenuExplorer.csproj" Id="cef2ab0d-4e5b-4830-bd13-6294b1cb4e11" />
+  </Folder>
+</Solution>
