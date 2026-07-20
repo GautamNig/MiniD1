@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="MiniD1.WPF.CodeGeneration/MiniD1.WPF.CodeGeneration.csproj" />
   <Project Path="MiniD1.WPF.Core/MiniD1.WPF.Core.csproj" Id="6c314b55-e18a-4d8f-b3ef-208cfb241557" />
   <Project Path="MiniD1.WPF.ExpressionEditor/MiniD1.WPF.ExpressionEditor.csproj" Id="0d1e4187-0b69-44f0-87fd-3307fd52a3bd" />
   <Project Path="MiniD1.WPF.Menu/MiniD1.WPF.Menu.csproj" Id="8dae3a86-9614-4ee3-8dbf-19e4921c5fa9" />

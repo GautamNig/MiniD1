@@ -57,7 +57,41 @@ namespace MiniD1.WPF.Menu
 
         public MiniHierarchicalPresenter? ParentItem { get; internal set; }
 
-        public bool IsExpanded { get; set; }
+        public static readonly DependencyProperty IsExpandedProperty =
+                            DependencyProperty.Register(
+                                nameof(IsExpanded),
+                                typeof(bool),
+                                typeof(MiniHierarchicalPresenter),
+                                new FrameworkPropertyMetadata(
+                                    false,
+                                    FrameworkPropertyMetadataOptions.AffectsMeasure |
+                                    FrameworkPropertyMetadataOptions.AffectsRender,
+                                    OnIsExpandedChanged));
+
+        public bool IsExpanded
+        {
+            get => (bool)GetValue(IsExpandedProperty);
+            set => SetValue(IsExpandedProperty, value);
+        }
+
+        private static void OnIsExpandedChanged(
+            DependencyObject d,
+            DependencyPropertyChangedEventArgs e)
+        {
+            var presenter = (MiniHierarchicalPresenter)d;
+
+            presenter.OnIsExpandedChanged(
+                (bool)e.OldValue,
+                (bool)e.NewValue);
+        }
+
+        protected virtual void OnIsExpandedChanged(
+            bool oldValue,
+            bool newValue)
+        {
+            System.Diagnostics.Debug.WriteLine(
+                                $"IsExpanded changed: {oldValue} -> {newValue}");
+        }
 
         public int Level =>
             ParentItem == null ? 0 : ParentItem.Level + 1;
