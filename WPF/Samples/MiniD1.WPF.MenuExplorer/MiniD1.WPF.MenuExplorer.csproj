@@ -9,6 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\Controls\MiniD1.WPF.Button\MiniD1.WPF.Button.csproj" />
     <ProjectReference Include="..\..\Controls\MiniD1.WPF.Core\MiniD1.WPF.Core.csproj" />
     <ProjectReference Include="..\..\Controls\MiniD1.WPF.ExpressionEditor\MiniD1.WPF.ExpressionEditor.csproj" />
     <ProjectReference Include="..\..\Controls\MiniD1.WPF.Menu\MiniD1.WPF.Menu.csproj" />

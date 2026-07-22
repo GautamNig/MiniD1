@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Controls/">
+    <Project Path="../Controls/MiniD1.WPF.Button/MiniD1.WPF.Button.csproj" Id="e6f66109-54df-400f-986a-e41708a7ddf0" />
     <Project Path="../Controls/MiniD1.WPF.Core/MiniD1.WPF.Core.csproj" />
     <Project Path="../Controls/MiniD1.WPF.ExpressionEditor/MiniD1.WPF.ExpressionEditor.csproj" />
     <Project Path="../Controls/MiniD1.WPF.Menu/MiniD1.WPF.Menu.csproj" />

@@ -3,6 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:menu="clr-namespace:MiniD1.WPF.Menu;assembly=MiniD1.WPF.Menu"
         xmlns:core="clr-namespace:MiniD1.WPF.Core;assembly=MiniD1.WPF.Core"
+        xmlns:btn="clr-namespace:MiniD1.WPF.Button.Button;assembly=MiniD1.WPF.Button"
         Title="Mini Menu Explorer"
         Width="600"
         Height="400">
@@ -23,9 +24,17 @@
 
         </menu:MiniMenuItem>
 
-        <!--<core:MiniItemsControl
-                x:Name="List"
-                Width="250"/>-->
+        <btn:MiniButton x:Name="MyButton" Content="Save">
+
+            <btn:MiniButton.Icon>
+
+                <TextBlock
+                    Text="💾"
+                    FontSize="18"/>
+
+            </btn:MiniButton.Icon>
+
+        </btn:MiniButton>
 
         <WrapPanel Margin="0,20,0,0">
 

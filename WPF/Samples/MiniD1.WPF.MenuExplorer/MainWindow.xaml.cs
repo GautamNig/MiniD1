@@ -1,6 +1,7 @@
 ﻿using MiniD1.WPF.Menu;
 using System.Diagnostics;
 using System.Windows;
+using System.Windows.Automation.Peers;
 
 namespace MiniD1.WPF.MenuExplorer;
 
@@ -9,6 +10,13 @@ public partial class MainWindow : Window
     public MainWindow()
     {
         InitializeComponent();
+
+        AutomationPeer peer =
+                UIElementAutomationPeer.CreatePeerForElement(MyButton);
+
+        Debug.WriteLine(peer.GetClassName());
+        Debug.WriteLine(peer.GetName());
+        Debug.WriteLine(peer.GetAutomationControlType());
 
         //List.AddItem("Apple");
         //List.AddItem("Orange");

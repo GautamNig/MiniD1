@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "MiniD1.WPF.TestHost": {
+      "commandName": "Project",
+      "commandLineArgs": "SimpleButtonWindow"
+    }
+  }
+}

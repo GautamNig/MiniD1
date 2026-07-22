@@ -1,3 +1,12 @@
 <Solution>
-  <Project Path="MiniD1.WPF.Menu.Tests/MiniD1.WPF.Menu.Tests.csproj" Id="2b7f7aa7-3bd2-42b3-8745-675035250d9d" />
+  <Folder Name="/Controls/">
+    <Project Path="../Controls/MiniD1.WPF.Button/MiniD1.WPF.Button.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="MiniD1.WPF.Button.UITests/MiniD1.WPF.Button.UITests.csproj" Id="88803c4c-dd5f-4f46-9cf9-559c22d1b02a" />
+    <Project Path="MiniD1.WPF.Menu.Tests/MiniD1.WPF.Menu.Tests.csproj" Id="2b7f7aa7-3bd2-42b3-8745-675035250d9d" />
+  </Folder>
+  <Project Path="MiniD1.WPF.TestHost/MiniD1.WPF.TestHost.csproj" Id="60d6a10f-9ece-4c75-a8f2-5ab09c52bed8" />
+  <Project Path="MiniD1.WPF.UIAutomation.Common/MiniD1.WPF.UIAutomation.Common.csproj" Id="1040b942-1803-4b0b-9dc7-c61f60540691" />
+  <Project Path="MiniD1.WPF.UIAutomation.Core/MiniD1.WPF.UIAutomation.Core.csproj" Id="eff60462-316f-4fa8-830e-31bacb7c39dc" />
 </Solution>
